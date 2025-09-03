@@ -12,7 +12,7 @@ DWORD GetProcID(const char* procName)
 //To Remove Warnings, do a negotion check,a negation check, a negative... however it's spelt, do it.
 int main()
 {
-	const char* dllPath = "E:\\Video Editor\\Green Eyes Hacking Videos\\AssaultCube\\DLL_Hijack_MainThread_ProcessAcID\\Debug\\DLL_Hijack_MainThread_ProcessAcID.dll";
+	const char* dllPath = "DLL_Hijack_MainThread_ProcessAcID.dll"; 
 	const char* procName = "ac_client.exe";
 
 	DWORD procID = GetProcID(procName);
